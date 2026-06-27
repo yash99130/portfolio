@@ -1,0 +1,259 @@
+{
+  "projects": [
+    {
+      "id": "artigan-ai",
+      "title": "Artigan AI",
+      "category": "AI SAAS",
+      "categoryVariant": "ai",
+      "year": "2024",
+      "role": "Flutter Developer",
+      "description": "AI-powered invoice intelligence platform automating document processing, validation, and reporting for enterprise finance teams.",
+      "contribution": "Built cross-platform mobile features with Flutter and contributed to AI-driven document processing workflows, validation pipelines, and enterprise reporting capabilities.",
+      "technologies": ["Flutter", "Next.js", "Node.js", "AI", "AWS"],
+      "stats": [
+        { "value": "10K+", "label": "Invoices" },
+        { "value": "500+", "label": "Users" }
+      ],
+      "links": [],
+      "order": 1
+    },
+    {
+      "id": "shear-brilliance",
+      "title": "Shear Brilliance",
+      "category": "Salon Management",
+      "categoryVariant": "mobile",
+      "year": "2024",
+      "role": "Flutter Developer",
+      "description": "Multi-location salon management and appointment booking platform with real-time scheduling, payments, and client communication. Led architecture design and technology selection to ensure scalability and efficiency for high-traffic salon operations.",
+      "contribution": "Led development overseeing architecture design. Implemented real-time updates with Socket.IO, Flutter mobile app, React admin panel, and Twilio for email/SMS notifications.",
+      "technologies": ["Flutter", "React", "Node.js", "Socket.IO"],
+      "stats": [
+        { "value": "50+", "label": "Salons" },
+        { "value": "Real-Time", "label": "Booking" }
+      ],
+      "links": [],
+      "order": 2
+    },
+    {
+      "id": "open-tales",
+      "title": "Open Tales",
+      "category": "AI Storytelling",
+      "categoryVariant": "ai",
+      "year": "2024",
+      "role": "Flutter Developer",
+      "description": "An innovative AI-powered children's storytelling platform that blends technology and creativity. Provides an engaging space where children can explore curated stories or create their own narratives using advanced AI capabilities with age-appropriate content filtering.",
+      "contribution": "Developed using .NET 6 Core for backend, Angular for responsive web interface, and Flutter for seamless mobile experiences. Built and enforced a robust content filtering system for child-safe storytelling.",
+      "technologies": ["Flutter", "Angular", ".NET 6 Core", "AI"],
+      "stats": [
+        { "value": "AI", "label": "Generated Stories" },
+        { "value": "Kid-Safe", "label": "Content" }
+      ],
+      "links": [],
+      "order": 3
+    },
+    {
+      "id": "maketrip",
+      "title": "MakeTrip",
+      "category": "AI Travel",
+      "categoryVariant": "ai",
+      "year": "2024",
+      "role": "Full Stack Developer",
+      "description": "An AI-driven travel planning platform that generates personalized trip itineraries in seconds. Delivers AI-powered itinerary generation, personalized recommendations, and budget-friendly options through advanced algorithms and a user-centric design approach.",
+      "contribution": "Optimized performance across web (Next.js, React) and mobile (Flutter) platforms. Integrated AI capabilities to analyze user preferences and deliver tailored recommendations for destinations, activities, and budgets.",
+      "technologies": ["Flutter", "Next.js", "React", "AI"],
+      "stats": [
+        { "value": "AI-Powered", "label": "Itineraries" },
+        { "value": "Cross-Platform", "label": "Web & Mobile" }
+      ],
+      "links": [
+        {
+          "label": "Play Store",
+          "url": "https://play.google.com/store/apps/details?id=com.openuniverse.maketrip",
+          "type": "play-store"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "id": "i-attend-capture",
+      "title": "i-Attend Capture",
+      "category": "Event Management",
+      "categoryVariant": "mobile",
+      "year": "2024",
+      "role": "Flutter Developer",
+      "description": "A robust mobile application designed to streamline attendance tracking for events, workshops, classes, and meetings of all sizes. Integrates seamlessly with the i-Attend cloud platform with RFID, Barcode, and QR Code-based attendee identification.",
+      "contribution": "Implemented auto-sync and manual sync functionalities with offline mode support. Developed user-friendly interfaces with audio-enabled scanning, manual attendance addition, and participant management.",
+      "technologies": [".NET 6 Core", "Angular", "Flutter"],
+      "stats": [
+        { "value": "RFID / QR", "label": "Scanning" },
+        { "value": "Offline", "label": "Sync Support" }
+      ],
+      "links": [
+        {
+          "label": "Play Store",
+          "url": "https://play.google.com/store/apps/details?id=com.tnetic.capture&hl=en_IN",
+          "type": "play-store"
+        },
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/i-attend-capture/id1439582113",
+          "type": "app-store"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "id": "i-attend-self-checkin",
+      "title": "i-Attend Self Check-In",
+      "category": "Event Management",
+      "categoryVariant": "mobile",
+      "year": "2024",
+      "role": "Flutter Developer",
+      "description": "A cross-platform mobile application that streamlines attendee self-check-ins at events, classes, and training sessions. Integrated with the i-Attend Cloud platform for attendance tracking, name badge creation, certificate generation, and event evaluations.",
+      "contribution": "Integrated QR code scanning and PIN entry functionalities. Optimized the app for performance and scalability, and contributed to deployment and publishing on app stores.",
+      "technologies": ["Next.js", "Flutter"],
+      "stats": [
+        { "value": "Self-Service", "label": "Check-In" },
+        { "value": "QR & PIN", "label": "Verification" }
+      ],
+      "links": [
+        {
+          "label": "Play Store",
+          "url": "https://play.google.com/store/apps/details?id=com.tnetic.iselfcheck&hl=en_IN",
+          "type": "play-store"
+        },
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/i-attend-self-check-in/id1421201302",
+          "type": "app-store"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "id": "i-attend-tap",
+      "title": "i-Attend TAP",
+      "category": "Event Management",
+      "categoryVariant": "mobile",
+      "year": "2024",
+      "role": "Flutter Developer",
+      "description": "A cutting-edge, paperless solution for managing events, conferences, and professional development programs. Integrated with i-Attend Cloud for real-time data synchronization with agenda viewing, event evaluations, and digital resources.",
+      "contribution": "Designed and implemented paperless event features using Flutter to deliver a seamless and responsive app experience across Android and iOS platforms.",
+      "technologies": [".NET 6 Core", "Angular", "Flutter"],
+      "stats": [
+        { "value": "Paperless", "label": "Events" },
+        { "value": "Real-Time", "label": "Cloud Sync" }
+      ],
+      "links": [
+        {
+          "label": "Play Store",
+          "url": "https://play.google.com/store/apps/details?id=com.tnetic.tap&hl=en_IN",
+          "type": "play-store"
+        },
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/i-attend-tap/id6476877075",
+          "type": "app-store"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "id": "openhouse",
+      "title": "OpenHouse",
+      "category": "Property Management",
+      "categoryVariant": "enterprise",
+      "year": "2024",
+      "role": "Full Stack Developer",
+      "description": "A comprehensive property management application designed to streamline the rental experience for property managers, landlords, and Airbnb hosts. Simplifies tracking bookings, managing tenant communications, scheduling maintenance, and monitoring property performance.",
+      "contribution": "Integrated real-time communication tools and financial insights dashboards. Collaborated on background check features for enterprise-level users and built a scalable application for long-term and short-term rental hosts.",
+      "technologies": ["Next.js", "React", "Flutter"],
+      "stats": [
+        { "value": "Unified", "label": "Property Ops" },
+        { "value": "Real-Time", "label": "Tenant Support" }
+      ],
+      "links": [
+        {
+          "label": "Play Store",
+          "url": "https://play.google.com/store/apps/details?id=com.openuniverse.openhouse",
+          "type": "play-store"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "id": "makestaff",
+      "title": "MakeStaff",
+      "category": "AI Recruitment",
+      "categoryVariant": "ai",
+      "year": "2024",
+      "role": "Flutter Developer",
+      "description": "An AI-driven recruitment platform that transforms the hiring process through intelligent candidate screening, automated interviews, and real-time performance evaluation. Helps recruiters and HR teams streamline talent acquisition with data-driven decisions.",
+      "contribution": "Contributed to AI-powered interview workflows, real-time candidate assessment features, API integrations, user experience optimization, and scalable cross-platform mobile solutions.",
+      "technologies": ["Flutter", "AI", "REST APIs"],
+      "stats": [
+        { "value": "AI", "label": "Interviews" },
+        { "value": "Automated", "label": "Screening" }
+      ],
+      "links": [
+        {
+          "label": "Play Store",
+          "url": "https://play.google.com/store/apps/details?id=com.openuniverse.makestaff",
+          "type": "play-store"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "id": "opengiving",
+      "title": "OpenGiving",
+      "category": "Social Impact",
+      "categoryVariant": "social",
+      "year": "2024",
+      "role": "Flutter Developer",
+      "description": "A mobile and web-based platform designed to empower individuals and organizations to contribute to their communities by donating items and funds. Focuses on sustainability and social impact by reducing waste and enabling easy access to essential resources.",
+      "contribution": "Worked on enhancing performance, scalability, and security. Developed scalable backend services with .NET 6 Core, responsive UI with Angular, and cross-platform mobile features with Flutter.",
+      "technologies": [".NET 6 Core", "Angular", "Flutter"],
+      "stats": [
+        { "value": "Community", "label": "Donations" },
+        { "value": "Sustainable", "label": "Giving" }
+      ],
+      "links": [
+        {
+          "label": "Play Store",
+          "url": "https://play.google.com/store/apps/details?id=com.app.opengiving",
+          "type": "play-store"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "id": "micard-plus-ble",
+      "title": "MiCard PLUS BLE Badge",
+      "category": "Enterprise Security",
+      "categoryVariant": "enterprise",
+      "year": "2024",
+      "role": "Flutter Developer",
+      "description": "A mobile application enabling users to seamlessly log in to printers, scanners, and multifunctional devices through their smartphones. Integrated with the MiCard PLUS BLE card reader for secure authentication via Bluetooth Low Energy.",
+      "contribution": "Supported Bluetooth 4.2+ compatibility with Android V13+. Enhanced security and ease of access for users in enterprise environments through reliable BLE communication and streamlined authentication workflows.",
+      "technologies": ["Flutter", "BLE", "Android", "iOS"],
+      "stats": [
+        { "value": "BLE 4.2+", "label": "Authentication" },
+        { "value": "Enterprise", "label": "Security" }
+      ],
+      "links": [
+        {
+          "label": "Play Store",
+          "url": "https://play.google.com/store/apps/details?id=com.rfideas.nt_ware",
+          "type": "play-store"
+        },
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/micard-plus-ble-badge/id6447471978",
+          "type": "app-store"
+        }
+      ],
+      "order": 11
+    }
+  ]
+}

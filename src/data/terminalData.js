@@ -1,0 +1,100 @@
+export const TERMINAL_BANNER = `┌─────────────────────────────────────┐
+│  Yash Patel  •  Senior Flutter Dev  │
+│  Type <span class="term-cmd-hl">help</span> to explore my portfolio  │
+└─────────────────────────────────────┘`;
+
+export const terminalWelcome =
+  'Welcome to Yash\'s portfolio terminal. Type <span class="term-cmd-hl">help</span> to get started.';
+
+export const terminalCommands = {
+  help: () => [
+    '',
+    '<span class="term-cmd-hl">Available Commands:</span>',
+    '  <span class="term-cmd-hl">whoami</span>     — About me',
+    '  <span class="term-cmd-hl">about</span>      — My background',
+    '  <span class="term-cmd-hl">skills</span>     — Technical skills',
+    '  <span class="term-cmd-hl">projects</span>   — Projects I\'ve built',
+    '  <span class="term-cmd-hl">experience</span> — Work experience',
+    '  <span class="term-cmd-hl">education</span>  — Education',
+    '  <span class="term-cmd-hl">contact</span>    — Contact info',
+    '  <span class="term-cmd-hl">social</span>     — Social links',
+    '  <span class="term-cmd-hl">banner</span>     — Show welcome banner',
+    '  <span class="term-cmd-hl">clear</span>      — Clear terminal',
+    '',
+  ],
+  whoami: () => [
+    '',
+    'Yash Patel',
+    'Senior Full Stack Mobile App Developer',
+    '5+ years building Flutter, React Native & Node.js apps.',
+    '',
+  ],
+  about: () => [
+    '',
+    'Senior Full Stack Mobile App Developer with 5+ years of',
+    'experience building scalable Android & iOS applications,',
+    'REST APIs, and backend systems for production products.',
+    '',
+    'Specialties: Flutter, React Native, Node.js, Firebase, Mobile Architecture',
+    'Location: Ahmedabad, India',
+    '',
+  ],
+  skills: () => [
+    '',
+    '<span class="term-cmd-hl">Mobile:</span>      Flutter (95%)  •  React Native (80%)',
+    '<span class="term-cmd-hl">Frontend:</span>    React.js (88%)  •  Angular (82%)  •  Next.js (85%)',
+    '<span class="term-cmd-hl">Backend:</span>     NestJS (90%)  •  Node.js (87%)  •  .NET Core (78%)',
+    '<span class="term-cmd-hl">Databases:</span>   PostgreSQL (85%)  •  MongoDB (82%)  •  MS SQL (80%)',
+    '<span class="term-cmd-hl">Tools:</span>       Git (92%)  •  Postman (85%)  •  Docker  •  AWS',
+    '',
+  ],
+  projects: () => [
+    '',
+    '<span class="term-cmd-hl">Products I\'ve Built & Shipped:</span>',
+    '  • Artigan AI        — AI-powered invoice platform',
+    '  • Shear Brilliance  — Salon management platform',
+    '  • Open Tales        — AI children\'s storytelling',
+    '  • MakeTrip          — AI travel planning',
+    '  • i-Attend Suite    — Enterprise attendance (3 apps)',
+    '  • OpenHouse         — Property management',
+    '  • MakeStaff         — AI recruitment platform',
+    '  • OpenGiving        — Community donation platform',
+    '  • MiCard Plus BLE   — BLE authentication badge',
+    '',
+  ],
+  experience: () => [
+    '',
+    '<span class="term-cmd-hl">Senior Full Stack Mobile App Developer</span>',
+    '  Nexuron Technologies  •  Jul 2025 – Present',
+    '',
+    '<span class="term-cmd-hl">Full Stack Mobile App Developer</span>',
+    '  Orionik Technologies  •  Dec 2024 – Jul 2025',
+    '  Expoders Solution  •  Jan 2021 – Dec 2024',
+    '',
+    '<span class="term-cmd-hl">.NET Intern</span>',
+    '  Algozil Infosoft  •  6 Month Internship',
+    '',
+  ],
+  education: () => [
+    '',
+    'MCA — Kalol Institute of Technology & Research Center',
+    '2016 – 2018',
+    '',
+    'Languages: English (90%)  •  Hindi (100%)  •  Gujarati (100%)',
+    '',
+  ],
+  contact: () => [
+    '',
+    '<span class="term-success">📧 yashpatel99130@gmail.com</span>',
+    '<span class="term-success">📞 +91 7096605915</span>',
+    '<span class="term-success">📍 Ahmedabad, Gujarat, India</span>',
+    '',
+  ],
+  social: () => [
+    '',
+    '<span class="term-cmd-hl">LinkedIn:</span> linkedin.com/in/yash-patel-9a4085220',
+    '<span class="term-cmd-hl">GitHub:</span>   github.com/yash99130',
+    '',
+  ],
+  banner: () => ['', ...TERMINAL_BANNER.split('\n'), ''],
+};
